@@ -1,5 +1,6 @@
 google.com, pub-8339567586448961, DIRECT, f08c47fec0942fa0
 vungle.com, 6b084fe1824b51cafc149609, DIRECT, c107d686becd2d77
+liftoff.ai, 6b084fe1824b51cafc149609, DIRECT, c107d686becd2d77
 
 connekt.ai, 5585919044, RESELLER
 taurusx.com, 70097, RESELLER
